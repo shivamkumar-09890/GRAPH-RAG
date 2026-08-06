@@ -1,0 +1,2385 @@
+{
+    "categories": {
+        "Document": {
+            "uri": "http://xmlns.com/foaf/0.1/Document",
+            "name": "Document",
+            "label": "Document",
+            "comment": "A document.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "superclasses": [],
+            "subclasses": [
+                "Image",
+                "PersonalProfileDocument"
+            ],
+            "equivalent_classes": [
+                "CreativeWork"
+            ],
+            "disjoint_classes": [
+                "Organization",
+                "Project"
+            ],
+            "properties": [
+                "primaryTopic",
+                "sha1",
+                "topic"
+            ],
+            "annotations": {}
+        },
+        "Agent": {
+            "uri": "http://xmlns.com/foaf/0.1/Agent",
+            "name": "Agent",
+            "label": "Agent",
+            "comment": "An agent (eg. person, group, software or physical artifact).",
+            "defined_by": null,
+            "superclasses": [],
+            "subclasses": [
+                "Group",
+                "Organization",
+                "Person"
+            ],
+            "equivalent_classes": [
+                "Agent"
+            ],
+            "disjoint_classes": [],
+            "properties": [
+                "account",
+                "age",
+                "aimChatID",
+                "birthday",
+                "gender",
+                "holdsAccount",
+                "icqChatID",
+                "interest",
+                "jabberID",
+                "made",
+                "mbox",
+                "mbox_sha1sum",
+                "msnChatID",
+                "openid",
+                "skypeID",
+                "status",
+                "tipjar",
+                "topic_interest",
+                "weblog",
+                "yahooChatID"
+            ],
+            "annotations": {}
+        },
+        "OnlineEcommerceAccount": {
+            "uri": "http://xmlns.com/foaf/0.1/OnlineEcommerceAccount",
+            "name": "OnlineEcommerceAccount",
+            "label": "Online E-commerce Account",
+            "comment": "An online e-commerce account.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "superclasses": [
+                "OnlineAccount"
+            ],
+            "subclasses": [],
+            "equivalent_classes": [],
+            "disjoint_classes": [],
+            "properties": [
+                "accountName",
+                "accountServiceHomepage"
+            ],
+            "annotations": {}
+        },
+        "Organization": {
+            "uri": "http://xmlns.com/foaf/0.1/Organization",
+            "name": "Organization",
+            "label": "Organization",
+            "comment": "An organization.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "superclasses": [
+                "Agent"
+            ],
+            "subclasses": [],
+            "equivalent_classes": [],
+            "disjoint_classes": [
+                "Document",
+                "Person"
+            ],
+            "properties": [
+                "account",
+                "age",
+                "aimChatID",
+                "birthday",
+                "gender",
+                "holdsAccount",
+                "icqChatID",
+                "interest",
+                "jabberID",
+                "made",
+                "mbox",
+                "mbox_sha1sum",
+                "msnChatID",
+                "openid",
+                "skypeID",
+                "status",
+                "tipjar",
+                "topic_interest",
+                "weblog",
+                "yahooChatID"
+            ],
+            "annotations": {}
+        },
+        "Project": {
+            "uri": "http://xmlns.com/foaf/0.1/Project",
+            "name": "Project",
+            "label": "Project",
+            "comment": "A project (a collective endeavour of some kind).",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "superclasses": [],
+            "subclasses": [],
+            "equivalent_classes": [],
+            "disjoint_classes": [
+                "Document",
+                "Person"
+            ],
+            "properties": [],
+            "annotations": {}
+        },
+        "Person": {
+            "uri": "http://xmlns.com/foaf/0.1/Person",
+            "name": "Person",
+            "label": "Person",
+            "comment": "A person.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "superclasses": [
+                "Agent",
+                "SpatialThing"
+            ],
+            "subclasses": [],
+            "equivalent_classes": [
+                "Person"
+            ],
+            "disjoint_classes": [
+                "Organization",
+                "Project"
+            ],
+            "properties": [
+                "account",
+                "age",
+                "aimChatID",
+                "based_near",
+                "birthday",
+                "currentProject",
+                "familyName",
+                "family_name",
+                "firstName",
+                "geekcode",
+                "gender",
+                "holdsAccount",
+                "icqChatID",
+                "img",
+                "interest",
+                "jabberID",
+                "knows",
+                "lastName",
+                "made",
+                "mbox",
+                "mbox_sha1sum",
+                "msnChatID",
+                "myersBriggs",
+                "openid",
+                "pastProject",
+                "plan",
+                "publications",
+                "schoolHomepage",
+                "skypeID",
+                "status",
+                "surname",
+                "tipjar",
+                "topic_interest",
+                "weblog",
+                "workInfoHomepage",
+                "workplaceHomepage",
+                "yahooChatID"
+            ],
+            "annotations": {}
+        },
+        "LabelProperty": {
+            "uri": "http://xmlns.com/foaf/0.1/LabelProperty",
+            "name": "LabelProperty",
+            "label": "Label Property",
+            "comment": "A foaf:LabelProperty is any RDF property with texual values that serve as labels.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "superclasses": [],
+            "subclasses": [],
+            "equivalent_classes": [],
+            "disjoint_classes": [],
+            "properties": [],
+            "annotations": {}
+        },
+        "OnlineAccount": {
+            "uri": "http://xmlns.com/foaf/0.1/OnlineAccount",
+            "name": "OnlineAccount",
+            "label": "Online Account",
+            "comment": "An online account.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "superclasses": [
+                "Thing"
+            ],
+            "subclasses": [
+                "OnlineChatAccount",
+                "OnlineEcommerceAccount",
+                "OnlineGamingAccount"
+            ],
+            "equivalent_classes": [],
+            "disjoint_classes": [],
+            "properties": [
+                "accountName",
+                "accountServiceHomepage"
+            ],
+            "annotations": {}
+        },
+        "Class": {
+            "uri": "http://www.w3.org/2000/01/rdf-schema#Class",
+            "name": "Class",
+            "label": null,
+            "comment": null,
+            "defined_by": null,
+            "superclasses": [],
+            "subclasses": [],
+            "equivalent_classes": [],
+            "disjoint_classes": [],
+            "properties": [],
+            "annotations": {}
+        },
+        "SpatialThing": {
+            "uri": "http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing",
+            "name": "SpatialThing",
+            "label": "Spatial Thing",
+            "comment": null,
+            "defined_by": null,
+            "superclasses": [],
+            "subclasses": [
+                "Person"
+            ],
+            "equivalent_classes": [],
+            "disjoint_classes": [],
+            "properties": [
+                "based_near"
+            ],
+            "annotations": {}
+        },
+        "Group": {
+            "uri": "http://xmlns.com/foaf/0.1/Group",
+            "name": "Group",
+            "label": "Group",
+            "comment": "A class of Agents.",
+            "defined_by": null,
+            "superclasses": [
+                "Agent"
+            ],
+            "subclasses": [],
+            "equivalent_classes": [],
+            "disjoint_classes": [],
+            "properties": [
+                "account",
+                "age",
+                "aimChatID",
+                "birthday",
+                "gender",
+                "holdsAccount",
+                "icqChatID",
+                "interest",
+                "jabberID",
+                "made",
+                "mbox",
+                "mbox_sha1sum",
+                "member",
+                "msnChatID",
+                "openid",
+                "skypeID",
+                "status",
+                "tipjar",
+                "topic_interest",
+                "weblog",
+                "yahooChatID"
+            ],
+            "annotations": {}
+        },
+        "OnlineGamingAccount": {
+            "uri": "http://xmlns.com/foaf/0.1/OnlineGamingAccount",
+            "name": "OnlineGamingAccount",
+            "label": "Online Gaming Account",
+            "comment": "An online gaming account.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "superclasses": [
+                "OnlineAccount"
+            ],
+            "subclasses": [],
+            "equivalent_classes": [],
+            "disjoint_classes": [],
+            "properties": [
+                "accountName",
+                "accountServiceHomepage"
+            ],
+            "annotations": {}
+        },
+        "OnlineChatAccount": {
+            "uri": "http://xmlns.com/foaf/0.1/OnlineChatAccount",
+            "name": "OnlineChatAccount",
+            "label": "Online Chat Account",
+            "comment": "An online chat account.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "superclasses": [
+                "OnlineAccount"
+            ],
+            "subclasses": [],
+            "equivalent_classes": [],
+            "disjoint_classes": [],
+            "properties": [
+                "accountName",
+                "accountServiceHomepage"
+            ],
+            "annotations": {}
+        },
+        "PersonalProfileDocument": {
+            "uri": "http://xmlns.com/foaf/0.1/PersonalProfileDocument",
+            "name": "PersonalProfileDocument",
+            "label": "PersonalProfileDocument",
+            "comment": "A personal profile RDF document.",
+            "defined_by": null,
+            "superclasses": [
+                "Document"
+            ],
+            "subclasses": [],
+            "equivalent_classes": [],
+            "disjoint_classes": [],
+            "properties": [
+                "primaryTopic",
+                "sha1",
+                "topic"
+            ],
+            "annotations": {}
+        },
+        "Image": {
+            "uri": "http://xmlns.com/foaf/0.1/Image",
+            "name": "Image",
+            "label": "Image",
+            "comment": "An image.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "superclasses": [
+                "Document"
+            ],
+            "subclasses": [],
+            "equivalent_classes": [
+                "ImageObject"
+            ],
+            "disjoint_classes": [],
+            "properties": [
+                "depicts",
+                "primaryTopic",
+                "sha1",
+                "thumbnail",
+                "topic"
+            ],
+            "annotations": {}
+        }
+    },
+    "properties": {
+        "knows": {
+            "uri": "http://xmlns.com/foaf/0.1/knows",
+            "name": "knows",
+            "label": "knows",
+            "comment": "A person known by this person (indicating some level of reciprocated interaction between the parties).",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Person"
+            ],
+            "ranges": [
+                "Person"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "isPrimaryTopicOf": {
+            "uri": "http://xmlns.com/foaf/0.1/isPrimaryTopicOf",
+            "name": "isPrimaryTopicOf",
+            "label": "is primary topic of",
+            "comment": "A document that this thing is the primary topic of.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Thing"
+            ],
+            "ranges": [
+                "Document"
+            ],
+            "inverse_of": "primaryTopic",
+            "equivalent_properties": [],
+            "subproperties": [
+                "homepage",
+                "openid"
+            ],
+            "superproperties": [
+                "page"
+            ],
+            "annotations": {}
+        },
+        "accountName": {
+            "uri": "http://xmlns.com/foaf/0.1/accountName",
+            "name": "accountName",
+            "label": "account name",
+            "comment": "Indicates the name (identifier) associated with this online account.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "OnlineAccount"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "title": {
+            "uri": "http://xmlns.com/foaf/0.1/title",
+            "name": "title",
+            "label": "title",
+            "comment": "Title (Mr, Mrs, Ms, Dr. etc)",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [],
+            "ranges": [],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "thumbnail": {
+            "uri": "http://xmlns.com/foaf/0.1/thumbnail",
+            "name": "thumbnail",
+            "label": "thumbnail",
+            "comment": "A derived thumbnail image.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Image"
+            ],
+            "ranges": [
+                "Image"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "icqChatID": {
+            "uri": "http://xmlns.com/foaf/0.1/icqChatID",
+            "name": "icqChatID",
+            "label": "ICQ chat ID",
+            "comment": "An ICQ chat ID",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [
+                "nick"
+            ],
+            "annotations": {}
+        },
+        "holdsAccount": {
+            "uri": "http://xmlns.com/foaf/0.1/holdsAccount",
+            "name": "holdsAccount",
+            "label": "account",
+            "comment": "Indicates an account held by this agent.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "OnlineAccount"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "member": {
+            "uri": "http://xmlns.com/foaf/0.1/member",
+            "name": "member",
+            "label": "member",
+            "comment": "Indicates a member of a Group",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Group"
+            ],
+            "ranges": [
+                "Agent"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "date": {
+            "uri": "http://purl.org/dc/elements/1.1/date",
+            "name": "date",
+            "label": null,
+            "comment": null,
+            "defined_by": null,
+            "property_type": "AnnotationProperty",
+            "domains": [],
+            "ranges": [],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "weblog": {
+            "uri": "http://xmlns.com/foaf/0.1/weblog",
+            "name": "weblog",
+            "label": "weblog",
+            "comment": "A weblog of some thing (whether person, group, company etc.).",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Document"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [
+                "page"
+            ],
+            "annotations": {}
+        },
+        "fundedBy": {
+            "uri": "http://xmlns.com/foaf/0.1/fundedBy",
+            "name": "fundedBy",
+            "label": "funded by",
+            "comment": "An organization funding a project or person.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Thing"
+            ],
+            "ranges": [
+                "Thing"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "sha1": {
+            "uri": "http://xmlns.com/foaf/0.1/sha1",
+            "name": "sha1",
+            "label": "sha1sum (hex)",
+            "comment": "A sha1sum hash, in hex.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Document"
+            ],
+            "ranges": [],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "givenName": {
+            "uri": "http://xmlns.com/foaf/0.1/givenName",
+            "name": "givenName",
+            "label": "Given name",
+            "comment": "The given name of some person.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [],
+            "ranges": [],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "givenname": {
+            "uri": "http://xmlns.com/foaf/0.1/givenname",
+            "name": "givenname",
+            "label": "Given name",
+            "comment": "The given name of some person.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [],
+            "ranges": [],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "description": {
+            "uri": "http://purl.org/dc/elements/1.1/description",
+            "name": "description",
+            "label": null,
+            "comment": null,
+            "defined_by": null,
+            "property_type": "AnnotationProperty",
+            "domains": [],
+            "ranges": [],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "made": {
+            "uri": "http://xmlns.com/foaf/0.1/made",
+            "name": "made",
+            "label": "made",
+            "comment": "Something that was made by this agent.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Thing"
+            ],
+            "inverse_of": "maker",
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "msnChatID": {
+            "uri": "http://xmlns.com/foaf/0.1/msnChatID",
+            "name": "msnChatID",
+            "label": "MSN chat ID",
+            "comment": "An MSN chat ID",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [
+                "nick"
+            ],
+            "annotations": {}
+        },
+        "mbox_sha1sum": {
+            "uri": "http://xmlns.com/foaf/0.1/mbox_sha1sum",
+            "name": "mbox_sha1sum",
+            "label": "sha1sum of a personal mailbox URI name",
+            "comment": "The sha1sum of the URI of an Internet mailbox associated with exactly one owner, the  first owner of the mailbox.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "aimChatID": {
+            "uri": "http://xmlns.com/foaf/0.1/aimChatID",
+            "name": "aimChatID",
+            "label": "AIM chat ID",
+            "comment": "An AIM chat ID",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [
+                "nick"
+            ],
+            "annotations": {}
+        },
+        "familyName": {
+            "uri": "http://xmlns.com/foaf/0.1/familyName",
+            "name": "familyName",
+            "label": "familyName",
+            "comment": "The family name of some person.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Person"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "workplaceHomepage": {
+            "uri": "http://xmlns.com/foaf/0.1/workplaceHomepage",
+            "name": "workplaceHomepage",
+            "label": "workplace homepage",
+            "comment": "A workplace homepage of some person; the homepage of an organization they work for.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Person"
+            ],
+            "ranges": [
+                "Document"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "publications": {
+            "uri": "http://xmlns.com/foaf/0.1/publications",
+            "name": "publications",
+            "label": "publications",
+            "comment": "A link to the publications of this person.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Person"
+            ],
+            "ranges": [
+                "Document"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "nick": {
+            "uri": "http://xmlns.com/foaf/0.1/nick",
+            "name": "nick",
+            "label": "nickname",
+            "comment": "A short informal nickname characterising an agent (includes login identifiers, IRC and other chat nicknames).",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [],
+            "ranges": [],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [
+                "aimChatID",
+                "icqChatID",
+                "msnChatID",
+                "skypeID",
+                "yahooChatID"
+            ],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "interest": {
+            "uri": "http://xmlns.com/foaf/0.1/interest",
+            "name": "interest",
+            "label": "interest",
+            "comment": "A page about a topic of interest to this person.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Document"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "phone": {
+            "uri": "http://xmlns.com/foaf/0.1/phone",
+            "name": "phone",
+            "label": "phone",
+            "comment": "A phone,  specified using fully qualified tel: URI scheme (refs: http://www.w3.org/Addressing/schemes.html#tel).",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [],
+            "ranges": [],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "dnaChecksum": {
+            "uri": "http://xmlns.com/foaf/0.1/dnaChecksum",
+            "name": "dnaChecksum",
+            "label": "DNA checksum",
+            "comment": "A checksum for the DNA of some thing. Joke.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "openid": {
+            "uri": "http://xmlns.com/foaf/0.1/openid",
+            "name": "openid",
+            "label": "openid",
+            "comment": "An OpenID for an Agent.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Document"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [
+                "isPrimaryTopicOf"
+            ],
+            "annotations": {}
+        },
+        "yahooChatID": {
+            "uri": "http://xmlns.com/foaf/0.1/yahooChatID",
+            "name": "yahooChatID",
+            "label": "Yahoo chat ID",
+            "comment": "A Yahoo chat ID",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [
+                "nick"
+            ],
+            "annotations": {}
+        },
+        "mbox": {
+            "uri": "http://xmlns.com/foaf/0.1/mbox",
+            "name": "mbox",
+            "label": "personal mailbox",
+            "comment": "A  personal mailbox, ie. an Internet mailbox associated with exactly one owner, the first owner of this mailbox. This is a 'static inverse functional property', in that  there is (across time and change) at most one individual that ever has any particular value for foaf:mbox.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Thing"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "maker": {
+            "uri": "http://xmlns.com/foaf/0.1/maker",
+            "name": "maker",
+            "label": "maker",
+            "comment": "An agent that  made this thing.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Thing"
+            ],
+            "ranges": [
+                "Agent"
+            ],
+            "inverse_of": "made",
+            "equivalent_properties": [
+                "creator"
+            ],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "jabberID": {
+            "uri": "http://xmlns.com/foaf/0.1/jabberID",
+            "name": "jabberID",
+            "label": "jabber ID",
+            "comment": "A jabber ID for something.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "tipjar": {
+            "uri": "http://xmlns.com/foaf/0.1/tipjar",
+            "name": "tipjar",
+            "label": "tipjar",
+            "comment": "A tipjar document for this agent, describing means for payment and reward.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Document"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [
+                "page"
+            ],
+            "annotations": {}
+        },
+        "account": {
+            "uri": "http://xmlns.com/foaf/0.1/account",
+            "name": "account",
+            "label": "account",
+            "comment": "Indicates an account held by this agent.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "OnlineAccount"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "status": {
+            "uri": "http://xmlns.com/foaf/0.1/status",
+            "name": "status",
+            "label": "status",
+            "comment": "A string expressing what the user is happy for the general public (normally) to know about their current activity.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "page": {
+            "uri": "http://xmlns.com/foaf/0.1/page",
+            "name": "page",
+            "label": "page",
+            "comment": "A page or document about this thing.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Thing"
+            ],
+            "ranges": [
+                "Document"
+            ],
+            "inverse_of": "topic",
+            "equivalent_properties": [],
+            "subproperties": [
+                "homepage",
+                "isPrimaryTopicOf",
+                "tipjar",
+                "weblog"
+            ],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "surname": {
+            "uri": "http://xmlns.com/foaf/0.1/surname",
+            "name": "surname",
+            "label": "Surname",
+            "comment": "The surname of some person.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Person"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "myersBriggs": {
+            "uri": "http://xmlns.com/foaf/0.1/myersBriggs",
+            "name": "myersBriggs",
+            "label": "myersBriggs",
+            "comment": "A Myers Briggs (MBTI) personality classification.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Person"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "accountServiceHomepage": {
+            "uri": "http://xmlns.com/foaf/0.1/accountServiceHomepage",
+            "name": "accountServiceHomepage",
+            "label": "account service homepage",
+            "comment": "Indicates a homepage of the service provide for this online account.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "OnlineAccount"
+            ],
+            "ranges": [
+                "Document"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "homepage": {
+            "uri": "http://xmlns.com/foaf/0.1/homepage",
+            "name": "homepage",
+            "label": "homepage",
+            "comment": "A homepage for some thing.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Thing"
+            ],
+            "ranges": [
+                "Document"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [
+                "isPrimaryTopicOf",
+                "page"
+            ],
+            "annotations": {}
+        },
+        "depicts": {
+            "uri": "http://xmlns.com/foaf/0.1/depicts",
+            "name": "depicts",
+            "label": "depicts",
+            "comment": "A thing depicted in this representation.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Image"
+            ],
+            "ranges": [
+                "Thing"
+            ],
+            "inverse_of": "depiction",
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "assurance": {
+            "uri": "http://xmlns.com/wot/0.1/assurance",
+            "name": "assurance",
+            "label": null,
+            "comment": null,
+            "defined_by": null,
+            "property_type": "AnnotationProperty",
+            "domains": [],
+            "ranges": [],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "age": {
+            "uri": "http://xmlns.com/foaf/0.1/age",
+            "name": "age",
+            "label": "age",
+            "comment": "The age in years of some agent.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "family_name": {
+            "uri": "http://xmlns.com/foaf/0.1/family_name",
+            "name": "family_name",
+            "label": "family_name",
+            "comment": "The family name of some person.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Person"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "topic_interest": {
+            "uri": "http://xmlns.com/foaf/0.1/topic_interest",
+            "name": "topic_interest",
+            "label": "topic_interest",
+            "comment": "A thing of interest to this person.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Thing"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "gender": {
+            "uri": "http://xmlns.com/foaf/0.1/gender",
+            "name": "gender",
+            "label": "gender",
+            "comment": "The gender of this Agent (typically but not necessarily 'male' or 'female').",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "geekcode": {
+            "uri": "http://xmlns.com/foaf/0.1/geekcode",
+            "name": "geekcode",
+            "label": "geekcode",
+            "comment": "A textual geekcode for this person, see http://www.geekcode.com/geek.html",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Person"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "workInfoHomepage": {
+            "uri": "http://xmlns.com/foaf/0.1/workInfoHomepage",
+            "name": "workInfoHomepage",
+            "label": "work info homepage",
+            "comment": "A work info homepage of some person; a page about their work for some organization.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Person"
+            ],
+            "ranges": [
+                "Document"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "schoolHomepage": {
+            "uri": "http://xmlns.com/foaf/0.1/schoolHomepage",
+            "name": "schoolHomepage",
+            "label": "schoolHomepage",
+            "comment": "A homepage of a school attended by the person.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Person"
+            ],
+            "ranges": [
+                "Document"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "primaryTopic": {
+            "uri": "http://xmlns.com/foaf/0.1/primaryTopic",
+            "name": "primaryTopic",
+            "label": "primary topic",
+            "comment": "The primary topic of some page or document.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Document"
+            ],
+            "ranges": [
+                "Thing"
+            ],
+            "inverse_of": "isPrimaryTopicOf",
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "plan": {
+            "uri": "http://xmlns.com/foaf/0.1/plan",
+            "name": "plan",
+            "label": "plan",
+            "comment": "A .plan comment, in the tradition of finger and '.plan' files.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Person"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "src_assurance": {
+            "uri": "http://xmlns.com/wot/0.1/src_assurance",
+            "name": "src_assurance",
+            "label": null,
+            "comment": null,
+            "defined_by": null,
+            "property_type": "AnnotationProperty",
+            "domains": [],
+            "ranges": [],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "birthday": {
+            "uri": "http://xmlns.com/foaf/0.1/birthday",
+            "name": "birthday",
+            "label": "birthday",
+            "comment": "The birthday of this Agent, represented in mm-dd string form, eg. '12-31'.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "focus": {
+            "uri": "http://xmlns.com/foaf/0.1/focus",
+            "name": "focus",
+            "label": "focus",
+            "comment": "The underlying or 'focal' entity associated with some SKOS-described concept.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Concept"
+            ],
+            "ranges": [
+                "Thing"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "depiction": {
+            "uri": "http://xmlns.com/foaf/0.1/depiction",
+            "name": "depiction",
+            "label": "depiction",
+            "comment": "A depiction of some thing.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Thing"
+            ],
+            "ranges": [
+                "Image"
+            ],
+            "inverse_of": "depicts",
+            "equivalent_properties": [],
+            "subproperties": [
+                "img"
+            ],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "membershipClass": {
+            "uri": "http://xmlns.com/foaf/0.1/membershipClass",
+            "name": "membershipClass",
+            "label": "membershipClass",
+            "comment": "Indicates the class of individuals that are a member of a Group",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [],
+            "ranges": [],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "topic": {
+            "uri": "http://xmlns.com/foaf/0.1/topic",
+            "name": "topic",
+            "label": "topic",
+            "comment": "A topic of some page or document.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Document"
+            ],
+            "ranges": [
+                "Thing"
+            ],
+            "inverse_of": "page",
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "name": {
+            "uri": "http://xmlns.com/foaf/0.1/name",
+            "name": "name",
+            "label": "name",
+            "comment": "A name for some thing.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Thing"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [
+                "label"
+            ],
+            "annotations": {}
+        },
+        "theme": {
+            "uri": "http://xmlns.com/foaf/0.1/theme",
+            "name": "theme",
+            "label": "theme",
+            "comment": "A theme.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Thing"
+            ],
+            "ranges": [
+                "Thing"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "based_near": {
+            "uri": "http://xmlns.com/foaf/0.1/based_near",
+            "name": "based_near",
+            "label": "based near",
+            "comment": "A location that something is based near, for some broadly human notion of near.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "SpatialThing"
+            ],
+            "ranges": [
+                "SpatialThing"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "currentProject": {
+            "uri": "http://xmlns.com/foaf/0.1/currentProject",
+            "name": "currentProject",
+            "label": "current project",
+            "comment": "A current project this person works on.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Person"
+            ],
+            "ranges": [
+                "Thing"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "pastProject": {
+            "uri": "http://xmlns.com/foaf/0.1/pastProject",
+            "name": "pastProject",
+            "label": "past project",
+            "comment": "A project this person has previously worked on.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Person"
+            ],
+            "ranges": [
+                "Thing"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "skypeID": {
+            "uri": "http://xmlns.com/foaf/0.1/skypeID",
+            "name": "skypeID",
+            "label": "Skype ID",
+            "comment": "A Skype ID",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Agent"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [
+                "nick"
+            ],
+            "annotations": {}
+        },
+        "logo": {
+            "uri": "http://xmlns.com/foaf/0.1/logo",
+            "name": "logo",
+            "label": "logo",
+            "comment": "A logo representing some thing.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Thing"
+            ],
+            "ranges": [
+                "Thing"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "lastName": {
+            "uri": "http://xmlns.com/foaf/0.1/lastName",
+            "name": "lastName",
+            "label": "lastName",
+            "comment": "The last name of a person.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Person"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "firstName": {
+            "uri": "http://xmlns.com/foaf/0.1/firstName",
+            "name": "firstName",
+            "label": "firstName",
+            "comment": "The first name of a person.",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Person"
+            ],
+            "ranges": [
+                "Literal"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        },
+        "img": {
+            "uri": "http://xmlns.com/foaf/0.1/img",
+            "name": "img",
+            "label": "image",
+            "comment": "An image that can be used to represent some thing (ie. those depictions which are particularly representative of something, eg. one's photo on a homepage).",
+            "defined_by": "http://xmlns.com/foaf/0.1/",
+            "property_type": "Property",
+            "domains": [
+                "Person"
+            ],
+            "ranges": [
+                "Image"
+            ],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [
+                "depiction"
+            ],
+            "annotations": {}
+        },
+        "term_status": {
+            "uri": "http://www.w3.org/2003/06/sw-vocab-status/ns#term_status",
+            "name": "term_status",
+            "label": null,
+            "comment": null,
+            "defined_by": null,
+            "property_type": "AnnotationProperty",
+            "domains": [],
+            "ranges": [],
+            "inverse_of": null,
+            "equivalent_properties": [],
+            "subproperties": [],
+            "superproperties": [],
+            "annotations": {}
+        }
+    },
+    "subclass_graph": {
+        "parent_to_children": {
+            "OnlineAccount": [
+                "OnlineChatAccount",
+                "OnlineEcommerceAccount",
+                "OnlineGamingAccount"
+            ],
+            "Agent": [
+                "Group",
+                "Organization",
+                "Person"
+            ],
+            "SpatialThing": [
+                "Person"
+            ],
+            "Thing": [
+                "OnlineAccount"
+            ],
+            "Document": [
+                "Image",
+                "PersonalProfileDocument"
+            ]
+        },
+        "child_to_parents": {
+            "OnlineEcommerceAccount": [
+                "OnlineAccount"
+            ],
+            "Organization": [
+                "Agent"
+            ],
+            "Person": [
+                "Agent",
+                "SpatialThing"
+            ],
+            "OnlineAccount": [
+                "Thing"
+            ],
+            "Group": [
+                "Agent"
+            ],
+            "OnlineGamingAccount": [
+                "OnlineAccount"
+            ],
+            "OnlineChatAccount": [
+                "OnlineAccount"
+            ],
+            "PersonalProfileDocument": [
+                "Document"
+            ],
+            "Image": [
+                "Document"
+            ]
+        }
+    },
+    "lookup": {
+        "uri_to_name": {
+            "http://xmlns.com/foaf/0.1/Document": "Document",
+            "http://xmlns.com/foaf/0.1/Agent": "Agent",
+            "http://xmlns.com/foaf/0.1/OnlineEcommerceAccount": "OnlineEcommerceAccount",
+            "http://xmlns.com/foaf/0.1/Organization": "Organization",
+            "http://xmlns.com/foaf/0.1/Project": "Project",
+            "http://xmlns.com/foaf/0.1/Person": "Person",
+            "http://xmlns.com/foaf/0.1/LabelProperty": "LabelProperty",
+            "http://xmlns.com/foaf/0.1/OnlineAccount": "OnlineAccount",
+            "http://www.w3.org/2000/01/rdf-schema#Class": "Class",
+            "http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing": "SpatialThing",
+            "http://xmlns.com/foaf/0.1/Group": "Group",
+            "http://xmlns.com/foaf/0.1/OnlineGamingAccount": "OnlineGamingAccount",
+            "http://xmlns.com/foaf/0.1/OnlineChatAccount": "OnlineChatAccount",
+            "http://xmlns.com/foaf/0.1/PersonalProfileDocument": "PersonalProfileDocument",
+            "http://xmlns.com/foaf/0.1/Image": "Image",
+            "http://xmlns.com/foaf/0.1/knows": "knows",
+            "http://xmlns.com/foaf/0.1/isPrimaryTopicOf": "isPrimaryTopicOf",
+            "http://xmlns.com/foaf/0.1/accountName": "accountName",
+            "http://purl.org/dc/elements/1.1/title": "title",
+            "http://xmlns.com/foaf/0.1/thumbnail": "thumbnail",
+            "http://xmlns.com/foaf/0.1/icqChatID": "icqChatID",
+            "http://xmlns.com/foaf/0.1/holdsAccount": "holdsAccount",
+            "http://xmlns.com/foaf/0.1/member": "member",
+            "http://purl.org/dc/elements/1.1/date": "date",
+            "http://xmlns.com/foaf/0.1/weblog": "weblog",
+            "http://xmlns.com/foaf/0.1/fundedBy": "fundedBy",
+            "http://xmlns.com/foaf/0.1/sha1": "sha1",
+            "http://xmlns.com/foaf/0.1/givenName": "givenName",
+            "http://xmlns.com/foaf/0.1/givenname": "givenname",
+            "http://purl.org/dc/elements/1.1/description": "description",
+            "http://xmlns.com/foaf/0.1/made": "made",
+            "http://xmlns.com/foaf/0.1/msnChatID": "msnChatID",
+            "http://xmlns.com/foaf/0.1/mbox_sha1sum": "mbox_sha1sum",
+            "http://xmlns.com/foaf/0.1/aimChatID": "aimChatID",
+            "http://xmlns.com/foaf/0.1/familyName": "familyName",
+            "http://xmlns.com/foaf/0.1/workplaceHomepage": "workplaceHomepage",
+            "http://xmlns.com/foaf/0.1/publications": "publications",
+            "http://xmlns.com/foaf/0.1/nick": "nick",
+            "http://xmlns.com/foaf/0.1/interest": "interest",
+            "http://xmlns.com/foaf/0.1/phone": "phone",
+            "http://xmlns.com/foaf/0.1/dnaChecksum": "dnaChecksum",
+            "http://xmlns.com/foaf/0.1/openid": "openid",
+            "http://xmlns.com/foaf/0.1/yahooChatID": "yahooChatID",
+            "http://xmlns.com/foaf/0.1/mbox": "mbox",
+            "http://xmlns.com/foaf/0.1/title": "title",
+            "http://xmlns.com/foaf/0.1/maker": "maker",
+            "http://xmlns.com/foaf/0.1/jabberID": "jabberID",
+            "http://xmlns.com/foaf/0.1/tipjar": "tipjar",
+            "http://xmlns.com/foaf/0.1/account": "account",
+            "http://xmlns.com/foaf/0.1/status": "status",
+            "http://xmlns.com/foaf/0.1/page": "page",
+            "http://xmlns.com/foaf/0.1/surname": "surname",
+            "http://xmlns.com/foaf/0.1/myersBriggs": "myersBriggs",
+            "http://xmlns.com/foaf/0.1/accountServiceHomepage": "accountServiceHomepage",
+            "http://xmlns.com/foaf/0.1/homepage": "homepage",
+            "http://xmlns.com/foaf/0.1/depicts": "depicts",
+            "http://xmlns.com/wot/0.1/assurance": "assurance",
+            "http://xmlns.com/foaf/0.1/age": "age",
+            "http://xmlns.com/foaf/0.1/family_name": "family_name",
+            "http://xmlns.com/foaf/0.1/topic_interest": "topic_interest",
+            "http://xmlns.com/foaf/0.1/gender": "gender",
+            "http://xmlns.com/foaf/0.1/geekcode": "geekcode",
+            "http://xmlns.com/foaf/0.1/workInfoHomepage": "workInfoHomepage",
+            "http://xmlns.com/foaf/0.1/schoolHomepage": "schoolHomepage",
+            "http://xmlns.com/foaf/0.1/primaryTopic": "primaryTopic",
+            "http://xmlns.com/foaf/0.1/plan": "plan",
+            "http://xmlns.com/wot/0.1/src_assurance": "src_assurance",
+            "http://xmlns.com/foaf/0.1/birthday": "birthday",
+            "http://xmlns.com/foaf/0.1/focus": "focus",
+            "http://xmlns.com/foaf/0.1/depiction": "depiction",
+            "http://xmlns.com/foaf/0.1/membershipClass": "membershipClass",
+            "http://xmlns.com/foaf/0.1/topic": "topic",
+            "http://xmlns.com/foaf/0.1/name": "name",
+            "http://xmlns.com/foaf/0.1/theme": "theme",
+            "http://xmlns.com/foaf/0.1/based_near": "based_near",
+            "http://xmlns.com/foaf/0.1/currentProject": "currentProject",
+            "http://xmlns.com/foaf/0.1/pastProject": "pastProject",
+            "http://xmlns.com/foaf/0.1/skypeID": "skypeID",
+            "http://xmlns.com/foaf/0.1/logo": "logo",
+            "http://xmlns.com/foaf/0.1/lastName": "lastName",
+            "http://xmlns.com/foaf/0.1/firstName": "firstName",
+            "http://xmlns.com/foaf/0.1/img": "img",
+            "http://www.w3.org/2003/06/sw-vocab-status/ns#term_status": "term_status"
+        },
+        "name_to_uri": {
+            "Document": "http://xmlns.com/foaf/0.1/Document",
+            "Agent": "http://xmlns.com/foaf/0.1/Agent",
+            "OnlineEcommerceAccount": "http://xmlns.com/foaf/0.1/OnlineEcommerceAccount",
+            "Organization": "http://xmlns.com/foaf/0.1/Organization",
+            "Project": "http://xmlns.com/foaf/0.1/Project",
+            "Person": "http://xmlns.com/foaf/0.1/Person",
+            "LabelProperty": "http://xmlns.com/foaf/0.1/LabelProperty",
+            "OnlineAccount": "http://xmlns.com/foaf/0.1/OnlineAccount",
+            "Class": "http://www.w3.org/2000/01/rdf-schema#Class",
+            "SpatialThing": "http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing",
+            "Group": "http://xmlns.com/foaf/0.1/Group",
+            "OnlineGamingAccount": "http://xmlns.com/foaf/0.1/OnlineGamingAccount",
+            "OnlineChatAccount": "http://xmlns.com/foaf/0.1/OnlineChatAccount",
+            "PersonalProfileDocument": "http://xmlns.com/foaf/0.1/PersonalProfileDocument",
+            "Image": "http://xmlns.com/foaf/0.1/Image",
+            "knows": "http://xmlns.com/foaf/0.1/knows",
+            "isPrimaryTopicOf": "http://xmlns.com/foaf/0.1/isPrimaryTopicOf",
+            "accountName": "http://xmlns.com/foaf/0.1/accountName",
+            "title": "http://xmlns.com/foaf/0.1/title",
+            "thumbnail": "http://xmlns.com/foaf/0.1/thumbnail",
+            "icqChatID": "http://xmlns.com/foaf/0.1/icqChatID",
+            "holdsAccount": "http://xmlns.com/foaf/0.1/holdsAccount",
+            "member": "http://xmlns.com/foaf/0.1/member",
+            "date": "http://purl.org/dc/elements/1.1/date",
+            "weblog": "http://xmlns.com/foaf/0.1/weblog",
+            "fundedBy": "http://xmlns.com/foaf/0.1/fundedBy",
+            "sha1": "http://xmlns.com/foaf/0.1/sha1",
+            "givenName": "http://xmlns.com/foaf/0.1/givenName",
+            "givenname": "http://xmlns.com/foaf/0.1/givenname",
+            "description": "http://purl.org/dc/elements/1.1/description",
+            "made": "http://xmlns.com/foaf/0.1/made",
+            "msnChatID": "http://xmlns.com/foaf/0.1/msnChatID",
+            "mbox_sha1sum": "http://xmlns.com/foaf/0.1/mbox_sha1sum",
+            "aimChatID": "http://xmlns.com/foaf/0.1/aimChatID",
+            "familyName": "http://xmlns.com/foaf/0.1/familyName",
+            "workplaceHomepage": "http://xmlns.com/foaf/0.1/workplaceHomepage",
+            "publications": "http://xmlns.com/foaf/0.1/publications",
+            "nick": "http://xmlns.com/foaf/0.1/nick",
+            "interest": "http://xmlns.com/foaf/0.1/interest",
+            "phone": "http://xmlns.com/foaf/0.1/phone",
+            "dnaChecksum": "http://xmlns.com/foaf/0.1/dnaChecksum",
+            "openid": "http://xmlns.com/foaf/0.1/openid",
+            "yahooChatID": "http://xmlns.com/foaf/0.1/yahooChatID",
+            "mbox": "http://xmlns.com/foaf/0.1/mbox",
+            "maker": "http://xmlns.com/foaf/0.1/maker",
+            "jabberID": "http://xmlns.com/foaf/0.1/jabberID",
+            "tipjar": "http://xmlns.com/foaf/0.1/tipjar",
+            "account": "http://xmlns.com/foaf/0.1/account",
+            "status": "http://xmlns.com/foaf/0.1/status",
+            "page": "http://xmlns.com/foaf/0.1/page",
+            "surname": "http://xmlns.com/foaf/0.1/surname",
+            "myersBriggs": "http://xmlns.com/foaf/0.1/myersBriggs",
+            "accountServiceHomepage": "http://xmlns.com/foaf/0.1/accountServiceHomepage",
+            "homepage": "http://xmlns.com/foaf/0.1/homepage",
+            "depicts": "http://xmlns.com/foaf/0.1/depicts",
+            "assurance": "http://xmlns.com/wot/0.1/assurance",
+            "age": "http://xmlns.com/foaf/0.1/age",
+            "family_name": "http://xmlns.com/foaf/0.1/family_name",
+            "topic_interest": "http://xmlns.com/foaf/0.1/topic_interest",
+            "gender": "http://xmlns.com/foaf/0.1/gender",
+            "geekcode": "http://xmlns.com/foaf/0.1/geekcode",
+            "workInfoHomepage": "http://xmlns.com/foaf/0.1/workInfoHomepage",
+            "schoolHomepage": "http://xmlns.com/foaf/0.1/schoolHomepage",
+            "primaryTopic": "http://xmlns.com/foaf/0.1/primaryTopic",
+            "plan": "http://xmlns.com/foaf/0.1/plan",
+            "src_assurance": "http://xmlns.com/wot/0.1/src_assurance",
+            "birthday": "http://xmlns.com/foaf/0.1/birthday",
+            "focus": "http://xmlns.com/foaf/0.1/focus",
+            "depiction": "http://xmlns.com/foaf/0.1/depiction",
+            "membershipClass": "http://xmlns.com/foaf/0.1/membershipClass",
+            "topic": "http://xmlns.com/foaf/0.1/topic",
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "theme": "http://xmlns.com/foaf/0.1/theme",
+            "based_near": "http://xmlns.com/foaf/0.1/based_near",
+            "currentProject": "http://xmlns.com/foaf/0.1/currentProject",
+            "pastProject": "http://xmlns.com/foaf/0.1/pastProject",
+            "skypeID": "http://xmlns.com/foaf/0.1/skypeID",
+            "logo": "http://xmlns.com/foaf/0.1/logo",
+            "lastName": "http://xmlns.com/foaf/0.1/lastName",
+            "firstName": "http://xmlns.com/foaf/0.1/firstName",
+            "img": "http://xmlns.com/foaf/0.1/img",
+            "term_status": "http://www.w3.org/2003/06/sw-vocab-status/ns#term_status"
+        },
+        "category_to_properties": {
+            "Document": [
+                "primaryTopic",
+                "sha1",
+                "topic"
+            ],
+            "Agent": [
+                "account",
+                "age",
+                "aimChatID",
+                "birthday",
+                "gender",
+                "holdsAccount",
+                "icqChatID",
+                "interest",
+                "jabberID",
+                "made",
+                "mbox",
+                "mbox_sha1sum",
+                "msnChatID",
+                "openid",
+                "skypeID",
+                "status",
+                "tipjar",
+                "topic_interest",
+                "weblog",
+                "yahooChatID"
+            ],
+            "OnlineEcommerceAccount": [
+                "accountName",
+                "accountServiceHomepage"
+            ],
+            "Organization": [
+                "account",
+                "age",
+                "aimChatID",
+                "birthday",
+                "gender",
+                "holdsAccount",
+                "icqChatID",
+                "interest",
+                "jabberID",
+                "made",
+                "mbox",
+                "mbox_sha1sum",
+                "msnChatID",
+                "openid",
+                "skypeID",
+                "status",
+                "tipjar",
+                "topic_interest",
+                "weblog",
+                "yahooChatID"
+            ],
+            "Project": [],
+            "Person": [
+                "account",
+                "age",
+                "aimChatID",
+                "based_near",
+                "birthday",
+                "currentProject",
+                "familyName",
+                "family_name",
+                "firstName",
+                "geekcode",
+                "gender",
+                "holdsAccount",
+                "icqChatID",
+                "img",
+                "interest",
+                "jabberID",
+                "knows",
+                "lastName",
+                "made",
+                "mbox",
+                "mbox_sha1sum",
+                "msnChatID",
+                "myersBriggs",
+                "openid",
+                "pastProject",
+                "plan",
+                "publications",
+                "schoolHomepage",
+                "skypeID",
+                "status",
+                "surname",
+                "tipjar",
+                "topic_interest",
+                "weblog",
+                "workInfoHomepage",
+                "workplaceHomepage",
+                "yahooChatID"
+            ],
+            "LabelProperty": [],
+            "OnlineAccount": [
+                "accountName",
+                "accountServiceHomepage"
+            ],
+            "Class": [],
+            "SpatialThing": [
+                "based_near"
+            ],
+            "Group": [
+                "account",
+                "age",
+                "aimChatID",
+                "birthday",
+                "gender",
+                "holdsAccount",
+                "icqChatID",
+                "interest",
+                "jabberID",
+                "made",
+                "mbox",
+                "mbox_sha1sum",
+                "member",
+                "msnChatID",
+                "openid",
+                "skypeID",
+                "status",
+                "tipjar",
+                "topic_interest",
+                "weblog",
+                "yahooChatID"
+            ],
+            "OnlineGamingAccount": [
+                "accountName",
+                "accountServiceHomepage"
+            ],
+            "OnlineChatAccount": [
+                "accountName",
+                "accountServiceHomepage"
+            ],
+            "PersonalProfileDocument": [
+                "primaryTopic",
+                "sha1",
+                "topic"
+            ],
+            "Image": [
+                "depicts",
+                "primaryTopic",
+                "sha1",
+                "thumbnail",
+                "topic"
+            ]
+        },
+        "property_to_domains": {
+            "knows": [
+                "Person"
+            ],
+            "isPrimaryTopicOf": [
+                "Thing"
+            ],
+            "accountName": [
+                "OnlineAccount"
+            ],
+            "title": [],
+            "thumbnail": [
+                "Image"
+            ],
+            "icqChatID": [
+                "Agent"
+            ],
+            "holdsAccount": [
+                "Agent"
+            ],
+            "member": [
+                "Group"
+            ],
+            "date": [],
+            "weblog": [
+                "Agent"
+            ],
+            "fundedBy": [
+                "Thing"
+            ],
+            "sha1": [
+                "Document"
+            ],
+            "givenName": [],
+            "givenname": [],
+            "description": [],
+            "made": [
+                "Agent"
+            ],
+            "msnChatID": [
+                "Agent"
+            ],
+            "mbox_sha1sum": [
+                "Agent"
+            ],
+            "aimChatID": [
+                "Agent"
+            ],
+            "familyName": [
+                "Person"
+            ],
+            "workplaceHomepage": [
+                "Person"
+            ],
+            "publications": [
+                "Person"
+            ],
+            "nick": [],
+            "interest": [
+                "Agent"
+            ],
+            "phone": [],
+            "dnaChecksum": [],
+            "openid": [
+                "Agent"
+            ],
+            "yahooChatID": [
+                "Agent"
+            ],
+            "mbox": [
+                "Agent"
+            ],
+            "maker": [
+                "Thing"
+            ],
+            "jabberID": [
+                "Agent"
+            ],
+            "tipjar": [
+                "Agent"
+            ],
+            "account": [
+                "Agent"
+            ],
+            "status": [
+                "Agent"
+            ],
+            "page": [
+                "Thing"
+            ],
+            "surname": [
+                "Person"
+            ],
+            "myersBriggs": [
+                "Person"
+            ],
+            "accountServiceHomepage": [
+                "OnlineAccount"
+            ],
+            "homepage": [
+                "Thing"
+            ],
+            "depicts": [
+                "Image"
+            ],
+            "assurance": [],
+            "age": [
+                "Agent"
+            ],
+            "family_name": [
+                "Person"
+            ],
+            "topic_interest": [
+                "Agent"
+            ],
+            "gender": [
+                "Agent"
+            ],
+            "geekcode": [
+                "Person"
+            ],
+            "workInfoHomepage": [
+                "Person"
+            ],
+            "schoolHomepage": [
+                "Person"
+            ],
+            "primaryTopic": [
+                "Document"
+            ],
+            "plan": [
+                "Person"
+            ],
+            "src_assurance": [],
+            "birthday": [
+                "Agent"
+            ],
+            "focus": [
+                "Concept"
+            ],
+            "depiction": [
+                "Thing"
+            ],
+            "membershipClass": [],
+            "topic": [
+                "Document"
+            ],
+            "name": [
+                "Thing"
+            ],
+            "theme": [
+                "Thing"
+            ],
+            "based_near": [
+                "SpatialThing"
+            ],
+            "currentProject": [
+                "Person"
+            ],
+            "pastProject": [
+                "Person"
+            ],
+            "skypeID": [
+                "Agent"
+            ],
+            "logo": [
+                "Thing"
+            ],
+            "lastName": [
+                "Person"
+            ],
+            "firstName": [
+                "Person"
+            ],
+            "img": [
+                "Person"
+            ],
+            "term_status": []
+        },
+        "property_to_ranges": {
+            "knows": [
+                "Person"
+            ],
+            "isPrimaryTopicOf": [
+                "Document"
+            ],
+            "accountName": [
+                "Literal"
+            ],
+            "title": [],
+            "thumbnail": [
+                "Image"
+            ],
+            "icqChatID": [
+                "Literal"
+            ],
+            "holdsAccount": [
+                "OnlineAccount"
+            ],
+            "member": [
+                "Agent"
+            ],
+            "date": [],
+            "weblog": [
+                "Document"
+            ],
+            "fundedBy": [
+                "Thing"
+            ],
+            "sha1": [],
+            "givenName": [],
+            "givenname": [],
+            "description": [],
+            "made": [
+                "Thing"
+            ],
+            "msnChatID": [
+                "Literal"
+            ],
+            "mbox_sha1sum": [
+                "Literal"
+            ],
+            "aimChatID": [
+                "Literal"
+            ],
+            "familyName": [
+                "Literal"
+            ],
+            "workplaceHomepage": [
+                "Document"
+            ],
+            "publications": [
+                "Document"
+            ],
+            "nick": [],
+            "interest": [
+                "Document"
+            ],
+            "phone": [],
+            "dnaChecksum": [
+                "Literal"
+            ],
+            "openid": [
+                "Document"
+            ],
+            "yahooChatID": [
+                "Literal"
+            ],
+            "mbox": [
+                "Thing"
+            ],
+            "maker": [
+                "Agent"
+            ],
+            "jabberID": [
+                "Literal"
+            ],
+            "tipjar": [
+                "Document"
+            ],
+            "account": [
+                "OnlineAccount"
+            ],
+            "status": [
+                "Literal"
+            ],
+            "page": [
+                "Document"
+            ],
+            "surname": [
+                "Literal"
+            ],
+            "myersBriggs": [
+                "Literal"
+            ],
+            "accountServiceHomepage": [
+                "Document"
+            ],
+            "homepage": [
+                "Document"
+            ],
+            "depicts": [
+                "Thing"
+            ],
+            "assurance": [],
+            "age": [
+                "Literal"
+            ],
+            "family_name": [
+                "Literal"
+            ],
+            "topic_interest": [
+                "Thing"
+            ],
+            "gender": [
+                "Literal"
+            ],
+            "geekcode": [
+                "Literal"
+            ],
+            "workInfoHomepage": [
+                "Document"
+            ],
+            "schoolHomepage": [
+                "Document"
+            ],
+            "primaryTopic": [
+                "Thing"
+            ],
+            "plan": [
+                "Literal"
+            ],
+            "src_assurance": [],
+            "birthday": [
+                "Literal"
+            ],
+            "focus": [
+                "Thing"
+            ],
+            "depiction": [
+                "Image"
+            ],
+            "membershipClass": [],
+            "topic": [
+                "Thing"
+            ],
+            "name": [
+                "Literal"
+            ],
+            "theme": [
+                "Thing"
+            ],
+            "based_near": [
+                "SpatialThing"
+            ],
+            "currentProject": [
+                "Thing"
+            ],
+            "pastProject": [
+                "Thing"
+            ],
+            "skypeID": [
+                "Literal"
+            ],
+            "logo": [
+                "Thing"
+            ],
+            "lastName": [
+                "Literal"
+            ],
+            "firstName": [
+                "Literal"
+            ],
+            "img": [
+                "Image"
+            ],
+            "term_status": []
+        }
+    },
+    "metadata": {
+        "source": "data/20140114.rdf",
+        "triple_count": 631
+    }
+}
