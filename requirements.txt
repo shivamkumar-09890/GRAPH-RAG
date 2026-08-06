@@ -5,11 +5,12 @@ aiohttp==3.14.1
 aiosignal==1.4.0
 annotated-doc==0.0.4
 annotated-types==0.7.0
+anthropic==0.120.2
 anyio==4.14.2
 argon2-cffi==25.1.0
 argon2-cffi-bindings==25.1.0
 arrow==1.4.0
-asttokens==3.0.2
+asttokens @ file:///home/task_177313474099879/croot/asttokens_1773135628875/work
 async-lru==2.3.0
 attrs==26.1.0
 babel==2.18.0
@@ -26,22 +27,26 @@ charset-normalizer==3.4.9
 chromadb==1.5.9
 click==8.4.2
 cloudpathlib==0.24.0
-comm==0.2.3
+comm @ file:///home/task_176311912799921/conda-bld/comm_1763119155507/work
 confection==1.3.3
 contourpy==1.3.3
 cryptography==49.0.0
 cuda-bindings==13.3.1
 cuda-pathfinder==1.5.6
 cuda-toolkit==13.0.3.0
+curated-tokenizers==0.0.9
+curated-transformers==0.1.1
 cycler==0.12.1
 cymem==2.0.13
-debugpy==1.8.21
-decorator==5.3.1
+debugpy @ file:///home/task_dKgtRgWRQZSeL_0/croot/debugpy_1783354456902/work
+decorator @ file:///home/task_178169121372528/croot/decorator_1781691315763/work
 defusedxml==0.7.1
 distro==1.9.0
+docstring_parser==0.18.0
 durationpy==0.10
 emoji==2.15.0
-executing==2.2.1
+en_core_web_trf @ https://github.com/explosion/spacy-models/releases/download/en_core_web_trf-3.8.0/en_core_web_trf-3.8.0-py3-none-any.whl#sha256=272a31e9d8530d1e075351d30a462d7e80e31da23574f1b274e200f3fff35bf5
+executing @ file:///home/task_175706124557094/conda-bld/executing_1757061259817/work
 faiss-cpu==1.14.3
 fastapi==0.139.2
 fastjsonschema==2.21.2
@@ -52,13 +57,21 @@ fonttools==4.63.0
 fqdn==1.5.1
 frozenlist==1.8.0
 fsspec==2026.6.0
+google-ai-generativelanguage==0.6.15
+google-api-core==2.33.0
+google-api-python-client==2.198.0
+google-auth==2.56.2
+google-auth-httplib2==0.4.0
+google-generativeai==0.8.6
 googleapis-common-protos==1.75.0
 greenlet==3.5.3
 grpcio==1.82.1
+grpcio-status==1.71.2
 h11==0.16.0
 hf-xet==1.5.2
 html5lib==1.1
 httpcore==1.0.9
+httplib2==0.32.0
 httptools==0.8.0
 httpx==0.28.1
 httpx-sse==0.4.3
@@ -67,14 +80,15 @@ idna==3.18
 importlib_resources==7.1.0
 iniconfig==2.3.0
 installer==0.7.0
-ipykernel==7.3.0
-ipython==9.15.0
-ipython_pygments_lexers==1.1.1
+ipykernel @ file:///home/task_177261241857786/croot/ipykernel_1772612454495/work
+ipython @ file:///home/task_TlQfwM9qSxKy2_0/croot/ipython_1784576803127/work
+ipython_pygments_lexers @ file:///croot/ipython_pygments_lexers_1744753235686/work
 ipywidgets==8.1.8
 isoduration==20.11.0
 isort==8.0.1
-jedi==0.20.0
+jedi @ file:///home/task_177868175557798/croot/jedi_1778681790901/work
 Jinja2==3.1.6
+jiter==0.16.0
 joblib==1.5.3
 json5==0.15.0
 jsonpatch==1.33
@@ -86,8 +100,8 @@ jupyter-console==6.6.3
 jupyter-events==0.12.1
 jupyter-lsp==2.3.1
 jupyter_builder==1.1.1
-jupyter_client==8.9.1
-jupyter_core==5.9.1
+jupyter_client @ file:///home/task_178118071458232/croot/jupyter_client_1781183267601/work
+jupyter_core @ file:///home/task_176458817296442/conda-bld/jupyter_core_1764588286514/work
 jupyter_server==2.20.0
 jupyter_server_terminals==0.5.4
 jupyterlab==4.6.1
@@ -117,7 +131,7 @@ markdown-it-py==4.2.0
 markdownify==1.2.3
 MarkupSafe==3.0.3
 matplotlib==3.11.1
-matplotlib-inline==0.2.2
+matplotlib-inline @ file:///home/task_LRcWyU_2ThOCI_0/croot/matplotlib-inline_1784795246818/work
 mdurl==0.1.2
 mistune==3.3.3
 mmh3==5.2.1
@@ -130,6 +144,7 @@ nbclient==0.11.0
 nbconvert==7.17.1
 nbformat==5.10.4
 neo4j==6.2.0
+nest-asyncio @ file:///croot/nest-asyncio_1708532673751/work
 nest-asyncio2==1.7.2
 networkx==3.6.1
 nh3==0.3.6
@@ -156,6 +171,7 @@ oauthlib==3.3.1
 olefile==0.47
 ollama==0.6.2
 onnxruntime==1.27.0
+openai==2.53.0
 opentelemetry-api==1.44.0
 opentelemetry-exporter-otlp-proto-common==1.44.0
 opentelemetry-exporter-otlp-proto-grpc==1.44.0
@@ -168,11 +184,11 @@ overrides==7.7.0
 packaging==26.0
 pandas==3.0.3
 pandocfilters==1.5.1
-parso==0.8.7
+parso @ file:///home/task_177867368583180/croot/parso_1778674006702/work
 pathspec==1.1.1
 pdfminer.six==20260107
 pdfplumber==0.11.10
-pexpect==4.9.0
+pexpect @ file:///home/task_176253519276066/conda-bld/pexpect_1762535937040/work
 pillow==12.3.0
 platformdirs==4.10.1
 plotly==6.9.0
@@ -181,16 +197,20 @@ preshed==3.0.13
 prometheus_client==0.25.0
 prompt_toolkit==3.0.52
 propcache==0.5.2
-protobuf==7.35.1
-psutil==7.2.2
-ptyprocess==0.7.0
-pure_eval==0.2.3
+proto-plus==1.28.2
+protobuf==5.29.6
+psutil @ file:///home/task_frrR-Q35RaO0Z_0/croot/psutil_1784875230532/work
+ptyprocess @ file:///opt/miniconda3/conda-bld/ptyprocess_1762424170819/work/dist/ptyprocess-0.7.0-py2.py3-none-any.whl#sha256=3470be7f810474c8a2ecfcd6e02acc6aea8483ab595417fa4e336362a349933e
+pure_eval @ file:///home/task_175706703828594/conda-bld/pure_eval_1757067053474/work
+pyarrow==25.0.0
+pyasn1==0.6.4
+pyasn1_modules==0.4.2
 pybase64==1.4.3
 pycparser==3.0
 pydantic==2.13.4
 pydantic-settings==2.14.2
 pydantic_core==2.46.4
-Pygments==2.20.0
+Pygments @ file:///home/task_177512698038530/croot/pygments_1775127007107/work
 pymupdf==1.28.0
 pyparsing==3.3.2
 pypdf==6.14.2
@@ -198,7 +218,7 @@ pypdfium2==5.12.1
 PyPika==0.51.1
 pyproject_hooks==1.2.0
 pytest==9.1.1
-python-dateutil==2.9.0.post0
+python-dateutil @ file:///croot/python-dateutil_1716495738603/work
 python-docx==1.2.0
 python-dotenv==1.2.2
 python-iso639==2026.4.20
@@ -208,9 +228,10 @@ python-oxmsg==0.0.2
 pytokens==0.4.1
 pytz==2026.2
 PyYAML==6.0.3
-pyzmq==27.1.0
+pyzmq @ file:///home/task_176237559798588/conda-bld/pyzmq_1762375611039/work
 rank-bm25==0.2.2
 RapidFuzz==3.14.5
+rdflib==7.6.0
 referencing==0.37.0
 regex==2026.7.19
 requests==2.34.2
@@ -228,16 +249,17 @@ scipy==1.17.1
 Send2Trash==2.1.0
 sentence-transformers==5.6.0
 shellingham==1.5.4
-six==1.17.0
+six @ file:///croot/six_1744271502820/work
 smart_open==8.0.1
 sniffio==1.3.1
 soupsieve==2.9
 spacy==3.8.14
+spacy-curated-transformers==0.3.1
 spacy-legacy==3.0.12
 spacy-loggers==1.0.5
 SQLAlchemy==2.0.51
 srsly==2.5.3
-stack-data==0.6.3
+stack_data @ file:///home/task_175706683579810/conda-bld/stack_data_1757067036897/work
 starlette==1.3.1
 sympy==1.14.0
 tenacity==9.1.4
@@ -247,25 +269,26 @@ threadpoolctl==3.6.0
 tinycss2==1.5.1
 tokenizers==0.22.2
 torch==2.13.0
-tornado==6.5.7
+tornado @ file:///home/task_178231488817983/croot/tornado_1782314930049/work
 tqdm==4.69.0
 traitlets==5.15.1
 transformers==5.14.1
 triton==3.7.1
 typer==0.27.0
 typing-inspection==0.4.2
-typing_extensions==4.16.0
+typing_extensions @ file:///home/task_CtU_auItQoiq2_0/croot/typing_extensions_1784100989412/work
 tzdata==2026.3
 unstructured==0.24.1
 unstructured-client==0.45.0
 uri-template==1.3.0
+uritemplate==4.2.0
 urllib3==2.7.0
 uuid_utils==0.17.0
 uvicorn==0.51.0
 uvloop==0.22.1
 wasabi==1.1.3
 watchfiles==1.2.0
-wcwidth==0.8.2
+wcwidth @ file:///home/task_FmwDSornQ3yms_0/croot/wcwidth_1783583589516/work
 weasel==1.0.0
 webcolors==25.10.0
 webencodings==0.5.1
