@@ -1,101 +1,32 @@
 import json
+import logging
 import re
 from typing import List
 
+from prompts.ner_prompt import LLM_NER_PROMPT
+from src.knowledgeAquisition.EntityDiscovery.ner.base import BaseNER
 from src.llm.manager import LLM
 from src.models.comnEntity import Entity
-from src.knowledgeAquisition.EntityDiscovery.ner.base import BaseNER
+
+logger = logging.getLogger(__name__)
 
 class LLMNER(BaseNER):
 
     def __init__(self, model="qwen3:8b"):
 
         self.llm = LLM(model)
+        logger.info("Initialized LLMNER with model: %s", model)
 
     def extract(self, text: str) -> List[Entity]:
 
-        prompt = f"""
-You are an expert Knowledge Graph Construction system.
+        logger.info("Starting entity extraction.")
+        logger.debug("Input text length: %d characters.", len(text))
 
-Your goal is NOT Named Entity Recognition.
+        prompt = LLM_NER_PROMPT.format(text=text)
 
-Your goal is to discover every possible node that should appear in a knowledge graph.
-
-For every sentence, identify ALL meaningful entities.
-
-Include:
-
-• People
-• Organizations
-• Countries
-• Cities
-• Locations
-• Universities
-• Companies
-• Awards
-• Books
-• Movies
-• Scientific Fields
-• Technologies
-• Events
-• Positions
-• Occupations
-• Titles
-• Offices
-• Nationalities
-• Religions
-• Languages
-• Products
-• Laws
-• Dates
-• Time Periods
-
-IMPORTANT
-Extract BOTH named entities and conceptual entities.
-For example,
-Input text: "Barack Obama was the 44th President of the United States."
-Output:
-
-[
-  {{
-    "text":"Barack Obama",
-    "label":"PERSON"
-  }},
-  {{
-    "text":"President",
-    "label":"POSITION"
-  }},
-  {{
-    "text":"United States",
-    "label":"COUNTRY"
-  }},
-  {{
-    "text":"44th",
-    "label":"ORDINAL"
-  }}
-]
-
-DO NOT extract pronouns. Return ONLY valid JSON.
-
-Format:
-
-[
-    {{
-        "text": "...",
-        "label": "..."
-    }}
-    {{
-        "text": "...",
-        "label": "..."
-    }}
-]
-
-Text:
-
-{text}
-"""
-
+        logger.debug("Sending prompt to LLM.")
         response = self.llm.generate(prompt)
+        logger.debug("Received response from LLM.")
 
         entities = []
 
@@ -104,10 +35,11 @@ Text:
             json_text = re.search(
                 r"\[.*\]",
                 response,
-                re.DOTALL
+                re.DOTALL,
             ).group()
 
             data = json.loads(json_text)
+            logger.debug("Parsed %d entities from LLM response.", len(data))
 
             for item in data:
 
@@ -116,6 +48,10 @@ Text:
                 start = text.find(entity_text)
 
                 if start == -1:
+                    logger.warning(
+                        "Entity '%s' not found in source text.",
+                        entity_text,
+                    )
                     continue
 
                 entities.append(
@@ -123,25 +59,14 @@ Text:
                         text=entity_text,
                         start=start,
                         end=start + len(entity_text),
-                        ner_label=item["label"],
                         confidence=1.0,
                     )
                 )
 
-        except Exception as e:
+            logger.info("Extracted %d entities.", len(entities))
 
-            print("LLM NER Parsing Error:", e)
+        except Exception:
+
+            logger.exception("Failed to parse LLM response.")
 
         return entities
-
-text = """
-Barack Obama was born in Hawaii.
-He later became the president of the United States.
-"""
-
-ner = LLMNER("qwen3:8b")
-
-entities = ner.extract(text)
-
-for e in entities:
-    print(e)
