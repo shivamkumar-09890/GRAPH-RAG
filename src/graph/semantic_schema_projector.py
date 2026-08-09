@@ -33,7 +33,8 @@ from neo4j import GraphDatabase
 from sentence_transformers import SentenceTransformer
 
 
-LOGGER = logging.getLogger("semantic_schema_projector")
+# LOGGER = logging.getLogger("semantic_schema_projector")
+logger = logging.getLogger(__name__)
 TOKEN_RE = re.compile(r"[^A-Z0-9_]+")
 WORD_RE = re.compile(r"[a-z0-9]+")
 
@@ -426,7 +427,7 @@ Return only this JSON structure:
     ) -> list[MappingDecision]:
         decisions: list[MappingDecision] = []
         for batch_number, batch in enumerate(chunks(profiles, self.batch_size), start=1):
-            LOGGER.info(
+            logger.info(
                 "Validating mapping batch %d containing %d candidates",
                 batch_number,
                 len(batch),
@@ -728,9 +729,9 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def main() -> None:
+def run_schema_alignment() -> None:
     args = parse_args()
-    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+    # logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     if not args.password:
         raise SystemExit("Set NEO4J_PASSWORD or pass --password")
     for name in ("llm_batch_size", "top_k", "profile_fact_limit", "write_batch_size"):
@@ -746,12 +747,12 @@ def main() -> None:
             driver, args.database, schema, args.profile_fact_limit,
             args.examples_per_profile,
         )
-        LOGGER.info("Found %d structurally compatible relationship profiles", len(profiles))
+        logger.info("Found %d structurally compatible relationship profiles", len(profiles))
         shortlisted = rank_profiles(
             profiles, schema, args.embedding_model, args.embedding_batch_size,
             args.top_k, args.minimum_similarity,
         )
-        LOGGER.info("Shortlisted %d profiles for validation", len(shortlisted))
+        logger.info("Shortlisted %d profiles for validation", len(shortlisted))
 
         if args.no_llm:
             decisions = embedding_only_decisions(
@@ -768,7 +769,7 @@ def main() -> None:
             decisions = validator.validate(schema, shortlisted)
 
         accepted = accepted_decisions(decisions, args.minimum_llm_confidence)
-        LOGGER.info("Accepted %d of %d candidate mappings", len(accepted), len(decisions))
+        logger.info("Accepted %d of %d candidate mappings", len(accepted), len(decisions))
         facts = fetch_projected_facts(
             driver, args.database, accepted, args.minimum_fact_confidence,
             args.validated_only,
@@ -777,7 +778,7 @@ def main() -> None:
             materialize_facts(
                 driver, args.database, schema, facts, args.write_batch_size
             )
-            LOGGER.info("Materialized %d schema-aligned assertions", len(facts))
+            logger.info("Materialized %d schema-aligned assertions", len(facts))
     finally:
         driver.close()
 
@@ -796,10 +797,10 @@ def main() -> None:
     save_json(manifest_path, manifest)
     save_json(json_path, dataset)
     save_csv(csv_path, dataset, schema)
-    LOGGER.info("Exported %d rows", len(dataset))
-    LOGGER.info("Mapping manifest: %s", manifest_path.resolve())
-    LOGGER.info("Dataset: %s and %s", csv_path.resolve(), json_path.resolve())
+    logger.info("Exported %d rows", len(dataset))
+    logger.info("Mapping manifest: %s", manifest_path.resolve())
+    logger.info("Dataset: %s and %s", csv_path.resolve(), json_path.resolve())
 
 
-if __name__ == "__main__":
-    main()
+# if __name__ == "__main__":
+#     main()

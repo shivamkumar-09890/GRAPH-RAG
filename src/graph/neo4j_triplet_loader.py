@@ -235,7 +235,7 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def main() -> None:
+def run_neo4j_triplet_pipeline() -> None:
     args = parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     if not args.password:
@@ -256,7 +256,7 @@ def main() -> None:
         loader.close()
 
 
-if __name__ == "__main__":
-    main()
+# if __name__ == "__main__":
+#     main()
 
 # src.graph.neo4j_triplet_loader
