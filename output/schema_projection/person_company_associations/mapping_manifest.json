@@ -1,0 +1,76 @@
+{
+  "schema": {
+    "name": "person_company_associations",
+    "subject_field": "person_name",
+    "subject_types": [
+      "PERSON"
+    ],
+    "object_field": "company_they_are_associated_with",
+    "object_types": [
+      "ORG",
+      "ORGANIZATION",
+      "COMPANY",
+      "CORPORATION",
+      "BUSINESS"
+    ],
+    "relationship_description": "A company connected to a person through employment, executive or leadership responsibility, founding, ownership, board membership, management, or another substantial professional role. Exclude weak connections such as merely receiving an award from a company, being mentioned by it, or attending an educational institution.",
+    "canonical_relationship": "ASSOCIATED_WITH"
+  },
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "ollama_model": "qwen3:8b",
+  "llm_batch_size": 20,
+  "accepted_count": 2,
+  "decisions": [
+    {
+      "candidate_id": "CONTRIBUTOR_TO|PERSON|ORG|forward",
+      "predicate": "CONTRIBUTOR_TO",
+      "direction": "forward",
+      "source_type": "PERSON",
+      "target_type": "ORG",
+      "role": "contributor",
+      "compatible": false,
+      "llm_confidence": 0.0,
+      "reason": "Contributor relationships are considered weak and incidental, not substantial professional roles",
+      "semantic_score": 0.5018694400787354,
+      "lexical_score": 0.023809523809523808,
+      "combined_score": 0.4301604526383536,
+      "examples": [
+        "Giannini --CONTRIBUTOR_TO--> American Banker & Financier"
+      ]
+    },
+    {
+      "candidate_id": "CEO_OF|PERSON|ORG|forward",
+      "predicate": "CEO_OF",
+      "direction": "forward",
+      "source_type": "PERSON",
+      "target_type": "ORG",
+      "role": "CEO",
+      "compatible": true,
+      "llm_confidence": 0.0,
+      "reason": "CEO is a valid executive leadership role matching the schema's requirements",
+      "semantic_score": 0.4971500635147095,
+      "lexical_score": 0.0,
+      "combined_score": 0.422577553987503,
+      "examples": [
+        "Abigail Johnson --CEO_OF--> Fidelity Investments"
+      ]
+    },
+    {
+      "candidate_id": "FOUNDED|PERSON|ORG|forward",
+      "predicate": "FOUNDED",
+      "direction": "forward",
+      "source_type": "PERSON",
+      "target_type": "ORG",
+      "role": "founder",
+      "compatible": true,
+      "llm_confidence": 0.0,
+      "reason": "Founding a company qualifies as a substantial professional association",
+      "semantic_score": 0.43638384342193604,
+      "lexical_score": 0.0,
+      "combined_score": 0.3709262669086456,
+      "examples": [
+        "Arthur Charles Nielsen --FOUNDED--> A.C. Nielsen Co."
+      ]
+    }
+  ]
+}
